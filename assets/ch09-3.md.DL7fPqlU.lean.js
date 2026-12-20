@@ -1,0 +1,1 @@
+import{_ as e,o as a,c as r,a4 as c}from"./chunks/framework.p9XKAlPS.js";const C=JSON.parse('{"title":"CRC와 ECC의 역할","description":"","frontmatter":{},"headers":[],"relativePath":"ch09-3.md","filePath":"ch09-3.md"}'),d={name:"ch09-3.md"};function s(o,t,i,n,l,h){return a(),r("div",null,[...t[0]||(t[0]=[c("",7)])])}const _=e(d,[["render",s]]);export{C as __pageData,_ as default};

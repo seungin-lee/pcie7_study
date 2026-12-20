@@ -1,0 +1,1 @@
+import{_ as t,o as a,c as r,a4 as d}from"./chunks/framework.p9XKAlPS.js";const _=JSON.parse('{"title":"PASID와 주소 공간","description":"","frontmatter":{},"headers":[],"relativePath":"ch22-1.md","filePath":"ch22-1.md"}'),c={name:"ch22-1.md"};function o(s,e,i,n,l,h){return a(),r("div",null,[...e[0]||(e[0]=[d("",7)])])}const P=t(c,[["render",o]]);export{_ as __pageData,P as default};

@@ -1,0 +1,1 @@
+import{_ as e,o as a,c as r,a4 as o}from"./chunks/framework.p9XKAlPS.js";const P=JSON.parse('{"title":"TPH와 PTM","description":"","frontmatter":{},"headers":[],"relativePath":"ch20-2.md","filePath":"ch20-2.md"}'),s={name:"ch20-2.md"};function d(c,t,n,i,h,l){return a(),r("div",null,[...t[0]||(t[0]=[o("",7)])])}const _=e(s,[["render",d]]);export{P as __pageData,_ as default};

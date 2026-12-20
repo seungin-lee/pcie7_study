@@ -1,0 +1,1 @@
+import{_ as e,o as a,c as r,a4 as s}from"./chunks/framework.p9XKAlPS.js";const T=JSON.parse('{"title":"ATS 요청과 응답","description":"","frontmatter":{},"headers":[],"relativePath":"ch22-2.md","filePath":"ch22-2.md"}'),d={name:"ch22-2.md"};function o(n,t,i,c,l,h){return a(),r("div",null,[...t[0]||(t[0]=[s("",7)])])}const _=e(d,[["render",o]]);export{T as __pageData,_ as default};

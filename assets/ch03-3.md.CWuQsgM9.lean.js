@@ -1,0 +1,1 @@
+import{_ as e,o,c as a,a4 as d}from"./chunks/framework.p9XKAlPS.js";const m=JSON.parse('{"title":"Posted와 Non-Posted","description":"","frontmatter":{},"headers":[],"relativePath":"ch03-3.md","filePath":"ch03-3.md"}'),r={name:"ch03-3.md"};function n(i,t,s,c,l,p){return o(),a("div",null,[...t[0]||(t[0]=[d("",9)])])}const b=e(r,[["render",n]]);export{m as __pageData,b as default};

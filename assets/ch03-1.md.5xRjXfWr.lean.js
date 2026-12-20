@@ -1,0 +1,1 @@
+import{_ as t,o as a,c as o,a4 as r}from"./chunks/framework.p9XKAlPS.js";const p=JSON.parse('{"title":"Memory와 I/O","description":"","frontmatter":{},"headers":[],"relativePath":"ch03-1.md","filePath":"ch03-1.md"}'),d={name:"ch03-1.md"};function s(c,e,n,i,l,h){return a(),o("div",null,[...e[0]||(e[0]=[r("",7)])])}const _=t(d,[["render",s]]);export{p as __pageData,_ as default};

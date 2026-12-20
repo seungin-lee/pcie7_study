@@ -1,0 +1,1 @@
+import{_ as e,o as a,c as r,a4 as d}from"./chunks/framework.p9XKAlPS.js";const b=JSON.parse('{"title":"전력 예산과 지연 통지","description":"","frontmatter":{},"headers":[],"relativePath":"ch17-3.md","filePath":"ch17-3.md"}'),o={name:"ch17-3.md"};function i(n,t,c,l,s,h){return a(),r("div",null,[...t[0]||(t[0]=[d("",9)])])}const _=e(o,[["render",i]]);export{b as __pageData,_ as default};

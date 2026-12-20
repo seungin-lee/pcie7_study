@@ -1,0 +1,1 @@
+import{_ as t,o as a,c as r,a4 as o}from"./chunks/framework.p9XKAlPS.js";const _=JSON.parse('{"title":"속성과 예외","description":"","frontmatter":{},"headers":[],"relativePath":"ch06-2.md","filePath":"ch06-2.md"}'),d={name:"ch06-2.md"};function s(n,e,i,c,l,h){return a(),r("div",null,[...e[0]||(e[0]=[o("",7)])])}const b=t(d,[["render",s]]);export{_ as __pageData,b as default};

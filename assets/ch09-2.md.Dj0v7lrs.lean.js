@@ -1,0 +1,1 @@
+import{_ as e,o as a,c as r,a4 as o}from"./chunks/framework.p9XKAlPS.js";const P=JSON.parse('{"title":"DLP와 NOP","description":"","frontmatter":{},"headers":[],"relativePath":"ch09-2.md","filePath":"ch09-2.md"}'),d={name:"ch09-2.md"};function i(l,t,s,c,n,h){return a(),r("div",null,[...t[0]||(t[0]=[o("",7)])])}const _=e(d,[["render",i]]);export{P as __pageData,_ as default};
