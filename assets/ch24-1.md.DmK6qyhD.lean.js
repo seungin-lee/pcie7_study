@@ -1,0 +1,1 @@
+import{_ as e,o as a,c as r,a4 as n}from"./chunks/framework.BbTPN2Gy.js";const p=JSON.parse('{"title":"In-band 관리 기능","description":"","frontmatter":{},"headers":[],"relativePath":"ch24-1.md","filePath":"ch24-1.md"}'),d={name:"ch24-1.md"};function o(s,t,c,i,l,h){return a(),r("div",null,[...t[0]||(t[0]=[n("",7)])])}const _=e(d,[["render",o]]);export{p as __pageData,_ as default};

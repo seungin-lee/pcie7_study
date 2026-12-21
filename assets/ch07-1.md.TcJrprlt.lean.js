@@ -1,1 +1,0 @@
-import{_ as t,o as a,c as n,a4 as r}from"./chunks/framework.p9XKAlPS.js";const p=JSON.parse('{"title":"Data Link 상태","description":"","frontmatter":{},"headers":[],"relativePath":"ch07-1.md","filePath":"ch07-1.md"}'),i={name:"ch07-1.md"};function c(o,e,s,d,l,h){return a(),n("div",null,[...e[0]||(e[0]=[r("",7)])])}const L=t(i,[["render",c]]);export{p as __pageData,L as default};

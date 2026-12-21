@@ -1,0 +1,1 @@
+import{_ as t,o as a,c as r,a4 as c}from"./chunks/framework.BbTPN2Gy.js";const b=JSON.parse('{"title":"SIOV","description":"","frontmatter":{},"headers":[],"relativePath":"ch21-3.md","filePath":"ch21-3.md"}'),d={name:"ch21-3.md"};function i(o,e,s,l,n,h){return a(),r("div",null,[...e[0]||(e[0]=[c("",7)])])}const f=t(d,[["render",i]]);export{b as __pageData,f as default};

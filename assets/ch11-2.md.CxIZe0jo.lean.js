@@ -1,1 +1,0 @@
-import{_ as t,o as a,c as r,a4 as n}from"./chunks/framework.p9XKAlPS.js";const p=JSON.parse('{"title":"Block과 Flit 정렬","description":"","frontmatter":{},"headers":[],"relativePath":"ch11-2.md","filePath":"ch11-2.md"}'),o={name:"ch11-2.md"};function d(c,e,l,i,s,h){return a(),r("div",null,[...e[0]||(e[0]=[n("",7)])])}const _=t(o,[["render",d]]);export{p as __pageData,_ as default};

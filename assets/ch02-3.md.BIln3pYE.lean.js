@@ -1,1 +1,0 @@
-import{_ as e,o as a,c as r,a4 as d}from"./chunks/framework.p9XKAlPS.js";const b=JSON.parse('{"title":"초기화에서 첫 전송까지","description":"","frontmatter":{},"headers":[],"relativePath":"ch02-3.md","filePath":"ch02-3.md"}'),n={name:"ch02-3.md"};function o(s,t,i,c,l,h){return a(),r("div",null,[...t[0]||(t[0]=[d("",7)])])}const _=e(n,[["render",o]]);export{b as __pageData,_ as default};

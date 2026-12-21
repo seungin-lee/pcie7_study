@@ -1,1 +1,0 @@
-import{_ as t,o as a,c as r,a4 as d}from"./chunks/framework.p9XKAlPS.js";const _=JSON.parse('{"title":"ACK와 NAK","description":"","frontmatter":{},"headers":[],"relativePath":"ch08-2.md","filePath":"ch08-2.md"}'),c={name:"ch08-2.md"};function o(s,e,n,i,l,h){return a(),r("div",null,[...e[0]||(e[0]=[d("",7)])])}const b=t(c,[["render",o]]);export{_ as __pageData,b as default};

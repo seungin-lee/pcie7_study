@@ -1,1 +1,0 @@
-import{_ as t,o as a,c as o,a4 as r}from"./chunks/framework.p9XKAlPS.js";const _=JSON.parse('{"title":"요청과 응답의 주체","description":"","frontmatter":{},"headers":[],"relativePath":"ch02-1.md","filePath":"ch02-1.md"}'),s={name:"ch02-1.md"};function d(n,e,c,i,l,p){return a(),o("div",null,[...e[0]||(e[0]=[r("",7)])])}const b=t(s,[["render",d]]);export{_ as __pageData,b as default};

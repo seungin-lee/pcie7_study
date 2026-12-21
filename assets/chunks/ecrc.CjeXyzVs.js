@@ -1,0 +1,1 @@
+function u(f){const o=f.map((t,s)=>s===0?t|1:s===2?t|64:t);let e=4294967295;const c=[e];for(const t of o){for(let s=0;s<8;s++){const l=e>>>31^t>>>s&1;e=(e<<1^(l?79764919:0))>>>0}c.push(e)}const n=~e>>>0;let r=0;for(let t=0;t<32;t++)r|=(n>>>t&1)<<(t^7);return{input:o,states:c,result:n,digest:r>>>0}}export{u as n};

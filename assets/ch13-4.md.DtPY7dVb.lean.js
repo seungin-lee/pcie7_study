@@ -1,1 +1,0 @@
-import{_ as e,o as a,c as r,a4 as s}from"./chunks/framework.p9XKAlPS.js";const b=JSON.parse('{"title":"Reset과 특수 상태","description":"","frontmatter":{},"headers":[],"relativePath":"ch13-4.md","filePath":"ch13-4.md"}'),d={name:"ch13-4.md"};function o(c,t,i,n,l,h){return a(),r("div",null,[...t[0]||(t[0]=[s("",7)])])}const _=e(d,[["render",o]]);export{b as __pageData,_ as default};

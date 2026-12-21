@@ -1,1 +1,0 @@
-import{_ as e,o as a,c as r,a4 as o}from"./chunks/framework.p9XKAlPS.js";const b=JSON.parse('{"title":"ACS와 ARI","description":"","frontmatter":{},"headers":[],"relativePath":"ch19-1.md","filePath":"ch19-1.md"}'),n={name:"ch19-1.md"};function d(i,t,c,s,l,h){return a(),r("div",null,[...t[0]||(t[0]=[o("",7)])])}const _=e(n,[["render",d]]);export{b as __pageData,_ as default};

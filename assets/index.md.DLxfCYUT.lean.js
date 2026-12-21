@@ -1,1 +1,0 @@
-import{_ as t,o as a,c as r,a4 as s}from"./chunks/framework.p9XKAlPS.js";const f=JSON.parse('{"title":"CPU와 장치의 주소 공간","description":"","frontmatter":{},"headers":[],"relativePath":"index.md","filePath":"index.md"}'),o={name:"index.md"};function i(d,e,c,h,n,l){return a(),r("div",null,[...e[0]||(e[0]=[s("",12)])])}const _=t(o,[["render",i]]);export{f as __pageData,_ as default};

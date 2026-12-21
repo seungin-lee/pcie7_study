@@ -1,1 +1,0 @@
-import{_ as t,o as a,c as r,a4 as o}from"./chunks/framework.p9XKAlPS.js";const b=JSON.parse('{"title":"MSI와 MSI-X","description":"","frontmatter":{},"headers":[],"relativePath":"ch16-2.md","filePath":"ch16-2.md"}'),d={name:"ch16-2.md"};function i(s,e,n,c,l,p){return a(),r("div",null,[...e[0]||(e[0]=[o("",7)])])}const f=t(d,[["render",i]]);export{b as __pageData,f as default};

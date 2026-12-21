@@ -1,0 +1,1 @@
+import{_ as e,o as a,c as r,a4 as d}from"./chunks/framework.BbTPN2Gy.js";const b=JSON.parse('{"title":"DOE와 장치 인증","description":"","frontmatter":{},"headers":[],"relativePath":"ch23-1.md","filePath":"ch23-1.md"}'),o={name:"ch23-1.md"};function n(c,t,s,i,h,l){return a(),r("div",null,[...t[0]||(t[0]=[d("",7)])])}const _=e(o,[["render",n]]);export{b as __pageData,_ as default};

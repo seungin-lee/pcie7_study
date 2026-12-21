@@ -1,1 +1,0 @@
-import{_ as t,o as a,c as r,a4 as s}from"./chunks/framework.p9XKAlPS.js";const _=JSON.parse('{"title":"Deskew와 SKP","description":"","frontmatter":{},"headers":[],"relativePath":"ch11-3.md","filePath":"ch11-3.md"}'),o={name:"ch11-3.md"};function n(c,e,d,i,l,h){return a(),r("div",null,[...e[0]||(e[0]=[s("",7)])])}const b=t(o,[["render",n]]);export{_ as __pageData,b as default};

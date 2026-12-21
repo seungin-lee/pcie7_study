@@ -1,1 +1,0 @@
-import{_ as t,o as a,c as r,a4 as s}from"./chunks/framework.p9XKAlPS.js";const _=JSON.parse('{"title":"INTx","description":"","frontmatter":{},"headers":[],"relativePath":"ch16-1.md","filePath":"ch16-1.md"}'),o={name:"ch16-1.md"};function d(n,e,i,c,l,h){return a(),r("div",null,[...e[0]||(e[0]=[s("",7)])])}const x=t(o,[["render",d]]);export{_ as __pageData,x as default};

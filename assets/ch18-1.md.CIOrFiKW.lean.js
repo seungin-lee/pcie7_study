@@ -1,1 +1,0 @@
-import{_ as e,o as r,c as a,a4 as o}from"./chunks/framework.p9XKAlPS.js";const p=JSON.parse('{"title":"오류의 분류와 전파","description":"","frontmatter":{},"headers":[],"relativePath":"ch18-1.md","filePath":"ch18-1.md"}'),d={name:"ch18-1.md"};function c(s,t,n,l,i,h){return r(),a("div",null,[...t[0]||(t[0]=[o("",7)])])}const _=e(d,[["render",c]]);export{p as __pageData,_ as default};

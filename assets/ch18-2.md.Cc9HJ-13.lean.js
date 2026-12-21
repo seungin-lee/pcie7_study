@@ -1,1 +1,0 @@
-import{_ as e,o as r,c as a,a4 as d}from"./chunks/framework.p9XKAlPS.js";const b=JSON.parse('{"title":"AER와 DPC","description":"","frontmatter":{},"headers":[],"relativePath":"ch18-2.md","filePath":"ch18-2.md"}'),o={name:"ch18-2.md"};function s(c,t,n,i,h,l){return r(),a("div",null,[...t[0]||(t[0]=[d("",7)])])}const f=e(o,[["render",s]]);export{b as __pageData,f as default};
