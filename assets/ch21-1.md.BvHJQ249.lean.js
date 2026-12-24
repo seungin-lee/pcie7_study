@@ -1,1 +1,0 @@
-import{_ as e,o as a,c as r,a4 as o}from"./chunks/framework.BbTPN2Gy.js";const u=JSON.parse('{"title":"PF와 VF","description":"","frontmatter":{},"headers":[],"relativePath":"ch21-1.md","filePath":"ch21-1.md"}'),n={name:"ch21-1.md"};function i(c,t,d,s,l,h){return a(),r("div",null,[...t[0]||(t[0]=[o("",7)])])}const f=e(n,[["render",i]]);export{u as __pageData,f as default};

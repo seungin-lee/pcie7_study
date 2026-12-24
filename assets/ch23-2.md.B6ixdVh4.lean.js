@@ -1,1 +1,0 @@
-import{_ as e,o as a,c as r,a4 as d}from"./chunks/framework.BbTPN2Gy.js";const _=JSON.parse('{"title":"IDE 적용 경계","description":"","frontmatter":{},"headers":[],"relativePath":"ch23-2.md","filePath":"ch23-2.md"}'),o={name:"ch23-2.md"};function i(c,t,n,s,h,l){return a(),r("div",null,[...t[0]||(t[0]=[d("",7)])])}const b=e(o,[["render",i]]);export{_ as __pageData,b as default};
